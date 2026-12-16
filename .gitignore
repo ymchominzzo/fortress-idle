@@ -1,0 +1,10 @@
+node_modules
+dist-ssr
+.tools
+*.local
+*.ait
+.env
+.env.local
+.DS_Store
+.vite
+npm-debug.log*
